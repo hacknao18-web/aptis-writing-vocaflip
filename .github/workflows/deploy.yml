@@ -24,7 +24,7 @@ jobs:
           node-version: 22
           cache: 'npm'
       - run: npm ci
-      - run: npm run build
+      - run: npm run build && cp dist/src-entry.html dist/index.html
       - uses: actions/configure-pages@v5
         with:
           enablement: true
